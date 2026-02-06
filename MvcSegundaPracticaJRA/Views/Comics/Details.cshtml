@@ -1,0 +1,20 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model Comic
+
+<h1>Detalles del Comic</h1>
+
+@if(Model != null)
+{
+    <div class="card" style="width: 18rem;">
+        <img src="@Model.Imagen" class="card-img-top" alt="...">
+        <div class="card-body">
+            <h5 class="card-title">@Model.Nombre</h5>
+            <p class="card-text">@Model.Descripcion</p>
+            <a class="btn btn-success" asp-controller="Comics" asp-action="Index">Volver</a>
+        </div>
+    </div> 
+}
